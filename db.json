@@ -640,6 +640,43 @@
         "type": "pcdsdevices.happi.containers.LCLSItem",
         "z": 788.8
     },
+    "at4k2": {
+        "_id": "at4k2",
+        "active": true,
+        "args": [
+            "{{prefix}}"
+        ],
+        "beamline": "RIX",
+        "creation": "Wed Dec  2 11:55:04 2026",
+        "device_class": "pcdsdevices.attenuator.AttenuatorSXR_Ladder",
+        "documentation": "https://confluence.slac.stanford.edu/pages/viewpage.action?pageId=587600705&spaceKey=L2SI&title=TXAS%2BSolid%2BAttenuator",
+        "functional_group": "Attenuator",
+        "input_branches": [
+            "K2"
+        ],
+        "ioc_arch": null,
+        "ioc_engineer": null,
+        "ioc_hutch": null,
+        "ioc_location": null,
+        "ioc_name": null,
+        "ioc_release": null,
+        "ioc_type": null,
+        "kwargs": {
+            "calculator_prefix": "{{calculator_prefix}}",
+            "name": "{{name}}"
+        },
+        "last_edit": "Wed Dec  2 11:55:04 2026",
+        "lightpath": true,
+        "location_group": "RIX H2.2",
+        "name": "at4k2",
+        "output_branches": [
+            "K2"
+        ],
+        "prefix": "AT4K2:L2SI",
+        "stand": "K2S20",
+        "type": "pcdsdevices.happi.containers.LCLSItem",
+        "z": 788.8
+    },
     "bt2l0_pleg_vgc01": {
         "_id": "bt2l0_pleg_vgc01",
         "active": true,
