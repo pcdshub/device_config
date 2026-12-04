@@ -647,8 +647,8 @@
             "{{prefix}}"
         ],
         "beamline": "RIX",
-        "creation": "Wed Dec  2 11:55:04 2026",
-        "device_class": "pcdsdevices.attenuator.AttenuatorSXR_Ladder",
+        "creation": "Thu Dec  3 12:16:13 2026",
+        "device_class": "pcdsdevices.attenuator.AT3K2",
         "documentation": "https://confluence.slac.stanford.edu/pages/viewpage.action?pageId=587600705&spaceKey=L2SI&title=TXAS%2BSolid%2BAttenuator",
         "functional_group": "Attenuator",
         "input_branches": [
@@ -665,7 +665,7 @@
             "calculator_prefix": "{{calculator_prefix}}",
             "name": "{{name}}"
         },
-        "last_edit": "Wed Dec  2 11:55:04 2026",
+        "last_edit": "Thu Dec  3 12:41:13 2026",
         "lightpath": true,
         "location_group": "RIX H2.2",
         "name": "at4k2",
