@@ -151,7 +151,7 @@
         ],
         "beamline": "TXI",
         "creation": "Mon Jul 18 16:05:19 2022",
-        "device_class": "pcdsdevices.device_types.ReflaserL2SI",
+        "device_class": "pcdsdevices.device_types.ReflaserL2SIMal",
         "documentation": null,
         "functional_group": "REF",
         "input_branches": [
@@ -167,7 +167,7 @@
         "kwargs": {
             "name": "{{name}}"
         },
-        "last_edit": "Wed Feb 22 15:42:20 2023",
+        "last_edit": "Mon Dec  7 16:30:16 2026",
         "lightpath": true,
         "location_group": "H1.1",
         "name": "al1l1",
@@ -33030,7 +33030,7 @@
         ],
         "beamline": "TXI",
         "creation": "Mon Jul 18 16:05:56 2022",
-        "device_class": "pcdsdevices.slits.BeckhoffSlits",
+        "device_class": "pcdsdevices.slits.TwinCATMRESlits",
         "documentation": null,
         "functional_group": "Apertures",
         "input_branches": [
@@ -33046,7 +33046,7 @@
         "kwargs": {
             "name": "{{name}}"
         },
-        "last_edit": "Wed Feb 22 15:46:03 2023",
+        "last_edit": "Mon Dec  7 16:37:16 2026",
         "lightpath": true,
         "location_group": "H1.1",
         "name": "sl3l1",
