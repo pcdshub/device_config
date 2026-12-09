@@ -43,7 +43,7 @@
         ],
         "beamline": "K3",
         "creation": "Thu Jun 13 15:24:49 2024",
-        "device_class": "pcdsdevices.device_types.ReflaserL2SI",
+        "device_class": "pcdsdevices.ref.ReflaserL2SIMal",
         "documentation": null,
         "functional_group": "REF",
         "input_branches": [
@@ -59,7 +59,7 @@
         "kwargs": {
             "name": "{{name}}"
         },
-        "last_edit": "Thu Jun 13 15:31:36 2024",
+        "last_edit": "Tue Dec  8 13:17:50 2026",
         "lightpath": false,
         "location_group": "TMO K3S01",
         "name": "al1k3",
@@ -151,7 +151,7 @@
         ],
         "beamline": "TXI",
         "creation": "Mon Jul 18 16:05:19 2022",
-        "device_class": "pcdsdevices.device_types.ReflaserL2SIMal",
+        "device_class": "pcdsdevices.device_types.ReflaserL2SI",
         "documentation": null,
         "functional_group": "REF",
         "input_branches": [
@@ -167,7 +167,7 @@
         "kwargs": {
             "name": "{{name}}"
         },
-        "last_edit": "Mon Dec  7 16:30:16 2026",
+        "last_edit": "Tue Dec  8 13:34:25 2026",
         "lightpath": true,
         "location_group": "H1.1",
         "name": "al1l1",
@@ -6803,7 +6803,7 @@
         ],
         "beamline": "KFE",
         "creation": "Mon Jul 18 16:05:28 2022",
-        "device_class": "pcdsdevices.pim.XPIM",
+        "device_class": "pcdsdevices.pim.XPIMMal",
         "documentation": null,
         "functional_group": "Imager",
         "input_branches": [
@@ -6819,7 +6819,7 @@
         "kwargs": {
             "name": "{{name}}"
         },
-        "last_edit": "Wed Feb 22 15:44:55 2023",
+        "last_edit": "Tue Dec  8 10:48:20 2026",
         "lightpath": true,
         "location_group": "Electron Beam Dump",
         "name": "im1k0",
@@ -7165,7 +7165,7 @@
         ],
         "beamline": "KFE",
         "creation": "Mon Jul 18 16:05:30 2022",
-        "device_class": "pcdsdevices.pim.IM2K0",
+        "device_class": "pcdsdevices.pim.IM2K0Mal",
         "documentation": null,
         "functional_group": "Imager",
         "input_branches": [
@@ -7181,7 +7181,7 @@
         "kwargs": {
             "name": "{{name}}"
         },
-        "last_edit": "Wed Feb 22 15:44:56 2023",
+        "last_edit": "Tue Dec  8 10:48:44 2026",
         "lightpath": true,
         "location_group": "Front End Enclosure",
         "name": "im2k0",
@@ -32742,7 +32742,7 @@
         ],
         "beamline": "K3",
         "creation": "Thu Jun 13 15:17:28 2024",
-        "device_class": "pcdsdevices.slits.BeckhoffSlits",
+        "device_class": "pcdsdevices.slits.TwinCATMRESlits",
         "documentation": null,
         "functional_group": "SLITS",
         "input_branches": [
@@ -32758,7 +32758,7 @@
         "kwargs": {
             "name": "{{name}}"
         },
-        "last_edit": "Thu Jun 13 15:32:57 2024",
+        "last_edit": "Tue Dec  8 13:36:40 2026",
         "lightpath": false,
         "location_group": "TMO K3S03",
         "name": "sl1k3",
@@ -33030,7 +33030,7 @@
         ],
         "beamline": "TXI",
         "creation": "Mon Jul 18 16:05:56 2022",
-        "device_class": "pcdsdevices.slits.TwinCATMRESlits",
+        "device_class": "pcdsdevices.slits.BeckhoffSlits",
         "documentation": null,
         "functional_group": "Apertures",
         "input_branches": [
@@ -33046,7 +33046,7 @@
         "kwargs": {
             "name": "{{name}}"
         },
-        "last_edit": "Mon Dec  7 16:37:16 2026",
+        "last_edit": "Tue Dec  8 13:38:36 2026",
         "lightpath": true,
         "location_group": "H1.1",
         "name": "sl3l1",
@@ -33461,7 +33461,7 @@
         ],
         "beamline": "KFE",
         "creation": "Mon Jul 18 16:05:58 2022",
-        "device_class": "pcdsdevices.sxr_test_absorber.SxrTestAbsorber",
+        "device_class": "pcdsdevices.stopper.ST1K0Mal",
         "documentation": null,
         "functional_group": "Stopper",
         "input_branches": [
@@ -33477,7 +33477,7 @@
         "kwargs": {
             "name": "{{name}}"
         },
-        "last_edit": "Wed Sep 16 11:23:42 2026",
+        "last_edit": "Tue Dec  8 10:43:31 2026",
         "lightpath": true,
         "location_group": "Front End Enclosure",
         "name": "st1k0",
