@@ -330,7 +330,7 @@
         "beamline": "TMO",
         "calculator_prefix": "AT1K4:CALC",
         "creation": "Mon Jul 18 16:05:20 2022",
-        "device_class": "pcdsdevices.attenuator.AT1K4",
+        "device_class": "pcdsdevices.attenuator.AT1K4Mal",
         "documentation": null,
         "functional_group": "Attenuator",
         "input_branches": [
@@ -347,7 +347,7 @@
             "calculator_prefix": "{{calculator_prefix}}",
             "name": "{{name}}"
         },
-        "last_edit": "Thu Dec  7 16:20:33 2023",
+        "last_edit": "Wed Dec  9 14:19:31 2026",
         "lightpath": true,
         "location_group": "0 FEE K4S24",
         "name": "at1k4",
@@ -6911,7 +6911,7 @@
         ],
         "beamline": "K3",
         "creation": "Mon Jul 18 16:05:29 2022",
-        "device_class": "pcdsdevices.pim.PPMCoolSwitch",
+        "device_class": "pcdsdevices.pim.PPMCoolSwitchCalibMal",
         "documentation": null,
         "functional_group": "Imager",
         "input_branches": [
@@ -6927,7 +6927,7 @@
         "kwargs": {
             "name": "{{name}}"
         },
-        "last_edit": "Thu Jun 13 15:34:12 2024",
+        "last_edit": "Wed Dec  9 15:33:06 2026",
         "lightpath": true,
         "location_group": "FEE",
         "name": "im1k3",
@@ -6983,7 +6983,7 @@
         ],
         "beamline": "TMO",
         "creation": "Mon Jul 18 16:05:29 2022",
-        "device_class": "pcdsdevices.pim.XPIM",
+        "device_class": "pcdsdevices.pim.XPIMMal",
         "documentation": null,
         "functional_group": "Imager",
         "input_branches": [
@@ -6999,7 +6999,7 @@
         "kwargs": {
             "name": "{{name}}"
         },
-        "last_edit": "Thu Dec  7 16:20:33 2023",
+        "last_edit": "Wed Dec  9 14:08:25 2026",
         "lightpath": true,
         "location_group": "0 FEE K4S24",
         "name": "im1k4",
@@ -19691,7 +19691,7 @@
     },
     "lm2k2_atm_dp1_ff1": {
         "_id": "lm2k2_atm_dp1_ff1",
-        "active": true,
+        "active": false,
         "args": [
             "{{prefix}}"
         ],
@@ -19718,7 +19718,7 @@
         "kwargs": {
             "name": "{{name}}"
         },
-        "last_edit": "Mon Sep 11 10:51:06 2023",
+        "last_edit": "Wed Dec  9 13:17:57 2026",
         "lightpath": false,
         "location_group": "3_lm2k2_atm",
         "name": "lm2k2_atm_dp1_ff1",
@@ -19755,7 +19755,7 @@
         "kwargs": {
             "name": "{{name}}"
         },
-        "last_edit": "Tue Sep 16 17:11:45 2025",
+        "last_edit": "Wed Dec  9 13:17:59 2026",
         "lightpath": false,
         "location_group": "3_lm2k2_atm",
         "name": "lm2k2_atm_dp1_tf1_pm1",
@@ -19790,7 +19790,7 @@
         "kwargs": {
             "name": "{{name}}"
         },
-        "last_edit": "Tue Sep 16 14:31:24 2025",
+        "last_edit": "Wed Dec  9 13:18:01 2026",
         "lightpath": false,
         "location_group": "3_lm2k2_atm",
         "name": "lm2k2_atm_dp1_tf1_sp1",
@@ -19802,7 +19802,7 @@
     },
     "lm2k2_atm_dp3_tf1_ff1": {
         "_id": "lm2k2_atm_dp3_tf1_ff1",
-        "active": true,
+        "active": false,
         "args": [
             "{{prefix}}"
         ],
@@ -19829,7 +19829,7 @@
         "kwargs": {
             "name": "{{name}}"
         },
-        "last_edit": "Wed Sep  6 18:07:14 2023",
+        "last_edit": "Wed Dec  9 13:18:04 2026",
         "lightpath": false,
         "location_group": "3_lm2k2_atm",
         "name": "lm2k2_atm_dp3_tf1_ff1",
@@ -19841,7 +19841,7 @@
     },
     "lm2k2_atm_dp3_tf1_nf1": {
         "_id": "lm2k2_atm_dp3_tf1_nf1",
-        "active": true,
+        "active": false,
         "args": [
             "{{prefix}}"
         ],
@@ -19868,7 +19868,7 @@
         "kwargs": {
             "name": "{{name}}"
         },
-        "last_edit": "Wed Sep  6 18:07:54 2023",
+        "last_edit": "Wed Dec  9 13:18:06 2026",
         "lightpath": false,
         "location_group": "3_lm2k2_atm",
         "name": "lm2k2_atm_dp3_tf1_nf1",
@@ -19907,7 +19907,7 @@
             "name": "{{name}}",
             "port": "0"
         },
-        "last_edit": "Mon Apr 14 17:59:11 2025",
+        "last_edit": "Wed Dec  9 13:18:08 2026",
         "lightpath": false,
         "location_group": "3_lm2k2_atm",
         "name": "lm2k2_atm_dp3_tf1_sl1",
@@ -19919,7 +19919,7 @@
     },
     "lm2k2_atm_env_sens": {
         "_id": "lm2k2_atm_env_sens",
-        "active": true,
+        "active": false,
         "args": [
             "{{prefix}}"
         ],
@@ -19931,6 +19931,8 @@
         "input_branches": null,
         "ioc_arch": "rhel7-x86_64",
         "ioc_base": "LM2K2:ATM_BHC",
+        "ioc_card_num": null,
+        "ioc_chan_num": null,
         "ioc_engineer": "tjohnson",
         "ioc_hutch": "LAS",
         "ioc_ip": "bhc-las-crixs-atm-01",
@@ -19941,7 +19943,7 @@
         "kwargs": {
             "name": "{{name}}"
         },
-        "last_edit": "Wed Feb 22 15:45:21 2023",
+        "last_edit": "Wed Dec  9 13:18:10 2026",
         "lightpath": false,
         "location_group": "3_lm2k2_atm",
         "name": "lm2k2_atm_env_sens",
@@ -19953,7 +19955,7 @@
     },
     "lm2k2_atm_mp1_img1_bs1": {
         "_id": "lm2k2_atm_mp1_img1_bs1",
-        "active": true,
+        "active": false,
         "args": [
             "{{prefix}}"
         ],
@@ -19982,7 +19984,7 @@
             "tilt_pv": "{{ioc_tilt_suffix}}",
             "tip_pv": "{{ioc_tip_suffix}}"
         },
-        "last_edit": "Tue Nov 12 10:53:04 2024",
+        "last_edit": "Wed Dec  9 13:18:13 2026",
         "lightpath": false,
         "location_group": "3_lm2k2_atm",
         "name": "lm2k2_atm_mp1_img1_bs1",
@@ -20018,7 +20020,7 @@
         "kwargs": {
             "name": "{{name}}"
         },
-        "last_edit": "Thu Oct  3 18:45:20 2024",
+        "last_edit": "Wed Dec  9 13:18:15 2026",
         "lightpath": false,
         "location_group": "3_lm2k2_atm",
         "name": "lm2k2_atm_mp1_img1_bs1_tilt1",
@@ -20054,7 +20056,7 @@
         "kwargs": {
             "name": "{{name}}"
         },
-        "last_edit": "Thu Oct  3 18:45:10 2024",
+        "last_edit": "Wed Dec  9 13:18:17 2026",
         "lightpath": false,
         "location_group": "3_lm2k2_atm",
         "name": "lm2k2_atm_mp1_img1_bs1_tip1",
@@ -20066,7 +20068,7 @@
     },
     "lm2k2_atm_mp1_mr1": {
         "_id": "lm2k2_atm_mp1_mr1",
-        "active": true,
+        "active": false,
         "args": [
             "{{prefix}}"
         ],
@@ -20095,7 +20097,7 @@
             "tilt_pv": "{{ioc_tilt_suffix}}",
             "tip_pv": "{{ioc_tip_suffix}}"
         },
-        "last_edit": "Thu Sep 14 12:51:32 2023",
+        "last_edit": "Wed Dec  9 13:18:20 2026",
         "lightpath": false,
         "location_group": "3_lm2k2_atm",
         "name": "lm2k2_atm_mp1_mr1",
@@ -20107,7 +20109,7 @@
     },
     "lm2k2_atm_mp1_mr2": {
         "_id": "lm2k2_atm_mp1_mr2",
-        "active": true,
+        "active": false,
         "args": [
             "{{prefix}}"
         ],
@@ -20136,7 +20138,7 @@
             "tilt_pv": "{{ioc_tilt_suffix}}",
             "tip_pv": "{{ioc_tip_suffix}}"
         },
-        "last_edit": "Thu Sep 14 12:52:15 2023",
+        "last_edit": "Wed Dec  9 13:18:22 2026",
         "lightpath": false,
         "location_group": "3_lm2k2_atm",
         "name": "lm2k2_atm_mp1_mr2",
@@ -20148,7 +20150,7 @@
     },
     "lm2k2_atm_mp1_sl1": {
         "_id": "lm2k2_atm_mp1_sl1",
-        "active": true,
+        "active": false,
         "args": [
             "{{prefix}}"
         ],
@@ -20175,7 +20177,7 @@
             "name": "{{name}}",
             "port": "15"
         },
-        "last_edit": "Wed Jul  9 17:45:37 2025",
+        "last_edit": "Wed Dec  9 13:18:24 2026",
         "lightpath": false,
         "location_group": "3_lm2k2_atm",
         "name": "lm2k2_atm_mp1_sl1",
@@ -20214,7 +20216,7 @@
             "name": "{{name}}",
             "port": "0"
         },
-        "last_edit": "Wed Dec  4 16:05:45 2024",
+        "last_edit": "Wed Dec  9 13:18:27 2026",
         "lightpath": false,
         "location_group": "3_lm2k2_atm",
         "name": "lm2k2_atm_mp1_wp1_lm1",
@@ -20226,7 +20228,7 @@
     },
     "lm2k2_atm_mp1_wp1_rm1": {
         "_id": "lm2k2_atm_mp1_wp1_rm1",
-        "active": true,
+        "active": false,
         "args": [
             "{{prefix}}"
         ],
@@ -20253,7 +20255,7 @@
             "name": "{{name}}",
             "port": "15"
         },
-        "last_edit": "Wed Jul  9 17:45:37 2025",
+        "last_edit": "Wed Dec  9 13:18:29 2026",
         "lightpath": false,
         "location_group": "3_lm2k2_atm",
         "name": "lm2k2_atm_mp1_wp1_rm1",
@@ -20265,7 +20267,7 @@
     },
     "lm2k2_atm_mp2_pol2": {
         "_id": "lm2k2_atm_mp2_pol2",
-        "active": true,
+        "active": false,
         "args": [
             "{{prefix}}"
         ],
@@ -20292,7 +20294,7 @@
             "name": "{{name}}",
             "port": "15"
         },
-        "last_edit": "Wed Jul  9 17:45:37 2025",
+        "last_edit": "Wed Dec  9 13:18:31 2026",
         "lightpath": false,
         "location_group": "3_lm2k2_atm",
         "name": "lm2k2_atm_mp2_pol2",
@@ -23540,7 +23542,7 @@
     },
     "lm2k2_inj_dp2_tf1_pm1": {
         "_id": "lm2k2_inj_dp2_tf1_pm1",
-        "active": true,
+        "active": false,
         "args": [
             "{{prefix}}"
         ],
@@ -23565,7 +23567,7 @@
         "kwargs": {
             "name": "{{name}}"
         },
-        "last_edit": "Wed Feb 22 15:45:26 2023",
+        "last_edit": "Wed Dec  9 13:02:22 2026",
         "lightpath": false,
         "location_group": "1_lm2k2_inj",
         "name": "lm2k2_inj_dp2_tf1_pm1",
@@ -23616,7 +23618,7 @@
     },
     "lm2k2_inj_dp2_tf1_sp1": {
         "_id": "lm2k2_inj_dp2_tf1_sp1",
-        "active": true,
+        "active": false,
         "args": [
             "{{prefix}}"
         ],
@@ -23639,7 +23641,7 @@
         "kwargs": {
             "name": "{{name}}"
         },
-        "last_edit": "Wed Feb 22 15:45:26 2023",
+        "last_edit": "Wed Dec  9 13:02:11 2026",
         "lightpath": false,
         "location_group": "1_lm2k2_inj",
         "name": "lm2k2_inj_dp2_tf1_sp1",
@@ -23688,7 +23690,7 @@
     },
     "lm2k2_inj_env_sens": {
         "_id": "lm2k2_inj_env_sens",
-        "active": true,
+        "active": false,
         "args": [
             "{{prefix}}"
         ],
@@ -23700,6 +23702,8 @@
         "input_branches": null,
         "ioc_arch": "rhel7-x86_64",
         "ioc_base": "LM2K2:INJ_BHC",
+        "ioc_card_num": null,
+        "ioc_chan_num": null,
         "ioc_engineer": "tjohnson",
         "ioc_hutch": "LAS",
         "ioc_ip": "bhc-las-crixs-inj-01",
@@ -23710,7 +23714,7 @@
         "kwargs": {
             "name": "{{name}}"
         },
-        "last_edit": "Wed Feb 22 15:45:26 2023",
+        "last_edit": "Wed Dec  9 13:01:47 2026",
         "lightpath": false,
         "location_group": "1_lm2k2_inj",
         "name": "lm2k2_inj_env_sens",
@@ -30916,7 +30920,7 @@
         ],
         "beamline": "KFE",
         "creation": "Mon Jul 18 16:05:51 2022",
-        "device_class": "pcdsdevices.device_types.WaveFrontSensorTargetCool",
+        "device_class": "pcdsdevices.wfs.WaveFrontSensorTargetCoolMal",
         "documentation": null,
         "functional_group": "WFS",
         "input_branches": [
@@ -30932,7 +30936,7 @@
         "kwargs": {
             "name": "{{name}}"
         },
-        "last_edit": "Wed Mar 13 15:04:10 2024",
+        "last_edit": "Wed Dec  9 15:01:30 2026",
         "lightpath": true,
         "location_group": "Front End Enclosure",
         "name": "pf1k0",
@@ -32349,7 +32353,7 @@
         ],
         "beamline": "KFE",
         "creation": "Tue Nov  8 09:38:35 2022",
-        "device_class": "pcdsdevices.rtds_ebd.RTDSX0ThreeStage",
+        "device_class": "pcdsdevices.rtds_ebd.RTDSX0ThreeStageMal",
         "documentation": null,
         "functional_group": "Motion",
         "input_branches": [
@@ -32365,7 +32369,7 @@
         "kwargs": {
             "name": "{{name}}"
         },
-        "last_edit": "Tue May  5 17:54:34 2026",
+        "last_edit": "Wed Dec  9 11:47:11 2026",
         "lightpath": true,
         "location_group": "Electron Beam Dump",
         "name": "rtdsx01",
@@ -32634,7 +32638,7 @@
         ],
         "beamline": "KFE",
         "creation": "Mon Jul 18 16:05:54 2022",
-        "device_class": "pcdsdevices.slits.PowerSlits",
+        "device_class": "pcdsdevices.slits.TwinCATMREPowerSlits",
         "documentation": null,
         "functional_group": "Slits",
         "input_branches": [
@@ -32650,7 +32654,7 @@
         "kwargs": {
             "name": "{{name}}"
         },
-        "last_edit": "Wed Feb 22 15:46:02 2023",
+        "last_edit": "Wed Dec  9 15:09:47 2026",
         "lightpath": true,
         "location_group": "Electron Beam Dump",
         "name": "sl1k0",
@@ -32886,7 +32890,7 @@
         ],
         "beamline": "KFE",
         "creation": "Mon Jul 18 16:05:55 2022",
-        "device_class": "pcdsdevices.slits.PowerSlits",
+        "device_class": "pcdsdevices.slits.TwinCATMREPowerSlits",
         "documentation": null,
         "functional_group": "Slits",
         "input_branches": [
@@ -32902,7 +32906,7 @@
         "kwargs": {
             "name": "{{name}}"
         },
-        "last_edit": "Wed Feb 22 15:46:02 2023",
+        "last_edit": "Wed Dec  9 15:10:03 2026",
         "lightpath": true,
         "location_group": "Front End Enclosure",
         "name": "sl2k0",
