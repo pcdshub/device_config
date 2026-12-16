@@ -25208,7 +25208,7 @@
         "ioc_release": "/cds/group/pcds/epics/ioc/common/smaract/R4.0.0",
         "ioc_tilt_channel": "10",
         "ioc_tilt_suffix": "_TILT1",
-        "ioc_tip_channel": "9",
+        "ioc_tip_channel": "11",
         "ioc_tip_suffix": "_TIP1",
         "ioc_type": "SmarAct",
         "kwargs": {
@@ -25216,7 +25216,7 @@
             "tilt_pv": "{{ioc_tilt_suffix}}",
             "tip_pv": "{{ioc_tip_suffix}}"
         },
-        "last_edit": "Fri Dec 11 15:28:42 2026",
+        "last_edit": "Mon Dec 14 18:01:54 2026",
         "lightpath": false,
         "location_group": "3_lm2k2_atm",
         "name": "lm3k2_atm_mp1_mr10",
@@ -25249,7 +25249,7 @@
         "ioc_release": "/cds/group/pcds/epics/ioc/common/smaract/R4.0.0",
         "ioc_tilt_channel": "12",
         "ioc_tilt_suffix": "_TILT1",
-        "ioc_tip_channel": "11",
+        "ioc_tip_channel": "7",
         "ioc_tip_suffix": "_TIP1",
         "ioc_type": "SmarAct",
         "kwargs": {
@@ -25257,7 +25257,7 @@
             "tilt_pv": "{{ioc_tilt_suffix}}",
             "tip_pv": "{{ioc_tip_suffix}}"
         },
-        "last_edit": "Fri Dec 11 15:28:42 2026",
+        "last_edit": "Mon Dec 14 18:02:11 2026",
         "lightpath": false,
         "location_group": "3_lm2k2_atm",
         "name": "lm3k2_atm_mp1_mr11",
@@ -25288,9 +25288,9 @@
         "ioc_location": null,
         "ioc_name": "ioc-lm3k2-mcs2-01",
         "ioc_release": "/cds/group/pcds/epics/ioc/common/smaract/R4.0.0",
-        "ioc_tilt_channel": "8",
+        "ioc_tilt_channel": "9",
         "ioc_tilt_suffix": "_TILT1",
-        "ioc_tip_channel": "7",
+        "ioc_tip_channel": "8",
         "ioc_tip_suffix": "_TIP1",
         "ioc_type": "SmarAct",
         "kwargs": {
@@ -25298,7 +25298,7 @@
             "tilt_pv": "{{ioc_tilt_suffix}}",
             "tip_pv": "{{ioc_tip_suffix}}"
         },
-        "last_edit": "Fri Dec 11 15:28:42 2026",
+        "last_edit": "Mon Dec 14 18:01:32 2026",
         "lightpath": false,
         "location_group": "3_lm2k2_atm",
         "name": "lm3k2_atm_mp1_mr9",
