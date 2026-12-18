@@ -19884,117 +19884,6 @@
         "type": "pcdsdevices.happi.containers.LasBasler",
         "z": -1.0
     },
-    "lm2k2_atm_mp1_sl1": {
-        "_id": "lm2k2_atm_mp1_sl1",
-        "active": true,
-        "args": [
-            "{{prefix}}"
-        ],
-        "beamline": "CRIX_MODS",
-        "creation": "Fri Aug 27 12:03:04 2021",
-        "device_class": "pcdsdevices.device_types.Ell6",
-        "documentation": null,
-        "functional_group": "elliptecs",
-        "ioc_alias": "LM2K2:ATM_MP1_SL1",
-        "ioc_arch": "rhel7-x86_64",
-        "ioc_base": "LM2K2:ATM:ELL:0",
-        "ioc_channel": "2",
-        "ioc_engineer": "tjohnson",
-        "ioc_hutch": "LAS",
-        "ioc_location": "ChemRIXS MODS",
-        "ioc_model": "ELL6",
-        "ioc_name": "ioc-lm2k2-atm-ell-01",
-        "ioc_release": "/reg/g/pcds/epics/ioc/common/thorlabs-ell/R0.0.6",
-        "ioc_serial": "DT03B1JU",
-        "ioc_type": "Elliptec",
-        "kwargs": {
-            "channel": "{{ioc_channel}}",
-            "name": "{{name}}",
-            "port": "0"
-        },
-        "last_edit": "Fri Aug 27 13:53:46 2021",
-        "lightpath": false,
-        "location_group": "3_lm2k2_atm",
-        "name": "lm2k2_atm_dp1_tf1_sl1",
-        "prefix": "LM2K2:ATM:ELL:1",
-        "stand": null,
-        "type": "pcdsdevices.happi.containers.Elliptec",
-        "z": -1.0
-    },
-    "lm2k2_atm_mp1_wp1_rm1": {
-        "_id": "lm2k2_atm_mp1_wp1_rm1",
-        "active": true,
-        "args": [
-            "{{prefix}}"
-        ],
-        "beamline": "CRIX_MODS",
-        "creation": "Fri Aug 27 13:15:30 2021",
-        "device_class": "pcdsdevices.device_types.EllRotation",
-        "documentation": null,
-        "functional_group": "elliptecs",
-        "ioc_alias": "LM2K2:ATM_MP1_WP1_RM1:ELL",
-        "ioc_arch": "rhel7-x86_64",
-        "ioc_base": "LM2K2:ATM:ELL:0",
-        "ioc_channel": "3",
-        "ioc_engineer": "tjohnson",
-        "ioc_hutch": "LAS",
-        "ioc_location": "ChemRIXS MODS",
-        "ioc_model": "ELL14",
-        "ioc_name": "ioc-lm2k2-atm-ell-02",
-        "ioc_release": "/reg/g/pcds/epics/ioc/common/thorlabs-ell/R0.0.6",
-        "ioc_serial": "DT03BIFA",
-        "ioc_type": "Elliptec",
-        "kwargs": {
-            "channel": "{{ioc_channel}}",
-            "name": "{{name}}",
-            "port": "0"
-        },
-        "last_edit": "Mon Oct  4 18:50:58 2021",
-        "lightpath": false,
-        "location_group": "3_lm2k2_atm",
-        "name": "lm2k2_atm_mp1_wp1_rm1",
-        "prefix": "LM2K2:ATM:ELL:1",
-        "stand": null,
-        "type": "pcdsdevices.happi.containers.Elliptec",
-        "z": -1.0
-    },
-    "lm2k2_atm_mp2_pol2": {
-        "_id": "lm2k2_atm_mp2_pol2",
-        "active": true,
-        "args": [
-            "{{prefix}}"
-        ],
-        "beamline": "CRIX_MODS",
-        "creation": "Mon Oct  4 18:48:00 2021",
-        "device_class": "pcdsdevices.device_types.EllRotation",
-        "documentation": null,
-        "functional_group": "elliptecs",
-        "ioc_alias": "LM2K2:ATM_MP2_POL2:M3",
-        "ioc_arch": "rhel7-x86_64",
-        "ioc_base": "LM2K2:ATM:ELL:0",
-        "ioc_channel": "4",
-        "ioc_engineer": "tjohnson",
-        "ioc_hutch": "LAS",
-        "ioc_location": "ChemRIXS MODS",
-        "ioc_model": "ELL14",
-        "ioc_name": "ioc-lm2k2-atm-ell-02",
-        "ioc_release": "/reg/g/pcds/epics/ioc/common/thorlabs-ell/R0.0.6",
-        "ioc_serial": "DT03BIFA",
-        "ioc_type": "Elliptec",
-        "kwargs": {
-            "channel": "{{ioc_channel}}",
-            "name": "{{name}}",
-            "port": "0"
-        },
-        "last_edit": "Mon Oct  4 18:48:00 2021",
-        "lightpath": false,
-        "location_group": "3_lm2k2_atm",
-        "name": "lm2k2_atm_mp2_pol2",
-        "prefix": "LM2K2:ATM:ELL:1",
-        "stand": null,
-        "type": "pcdsdevices.happi.containers.Elliptec",
-        "z": -1.0
-    },
     "lm2k2_atm_mp1_dly1": {
         "_id": "lm2k2_atm_mp1_dly1",
         "active": true,
@@ -20316,6 +20205,117 @@
         "prefix": "LM2K2:ATM_MP1_MR7",
         "stand": null,
         "type": "pcdsdevices.happi.containers.SmarActTipTiltMotor",
+        "z": -1.0
+    },
+    "lm2k2_atm_mp1_sl1": {
+        "_id": "lm2k2_atm_mp1_sl1",
+        "active": true,
+        "args": [
+            "{{prefix}}"
+        ],
+        "beamline": "CRIX_MODS",
+        "creation": "Fri Aug 27 12:03:04 2021",
+        "device_class": "pcdsdevices.device_types.Ell6",
+        "documentation": null,
+        "functional_group": "elliptecs",
+        "ioc_alias": "LM2K2:ATM_MP1_SL1",
+        "ioc_arch": "rhel7-x86_64",
+        "ioc_base": "LM2K2:ATM:ELL:0",
+        "ioc_channel": "2",
+        "ioc_engineer": "tjohnson",
+        "ioc_hutch": "LAS",
+        "ioc_location": "ChemRIXS MODS",
+        "ioc_model": "ELL6",
+        "ioc_name": "ioc-lm2k2-atm-ell-01",
+        "ioc_release": "/reg/g/pcds/epics/ioc/common/thorlabs-ell/R0.0.6",
+        "ioc_serial": "DT03B1JU",
+        "ioc_type": "Elliptec",
+        "kwargs": {
+            "channel": "{{ioc_channel}}",
+            "name": "{{name}}",
+            "port": "0"
+        },
+        "last_edit": "Fri Aug 27 13:53:46 2021",
+        "lightpath": false,
+        "location_group": "3_lm2k2_atm",
+        "name": "lm2k2_atm_dp1_tf1_sl1",
+        "prefix": "LM2K2:ATM:ELL:1",
+        "stand": null,
+        "type": "pcdsdevices.happi.containers.Elliptec",
+        "z": -1.0
+    },
+    "lm2k2_atm_mp1_wp1_rm1": {
+        "_id": "lm2k2_atm_mp1_wp1_rm1",
+        "active": true,
+        "args": [
+            "{{prefix}}"
+        ],
+        "beamline": "CRIX_MODS",
+        "creation": "Fri Aug 27 13:15:30 2021",
+        "device_class": "pcdsdevices.device_types.EllRotation",
+        "documentation": null,
+        "functional_group": "elliptecs",
+        "ioc_alias": "LM2K2:ATM_MP1_WP1_RM1:ELL",
+        "ioc_arch": "rhel7-x86_64",
+        "ioc_base": "LM2K2:ATM:ELL:0",
+        "ioc_channel": "3",
+        "ioc_engineer": "tjohnson",
+        "ioc_hutch": "LAS",
+        "ioc_location": "ChemRIXS MODS",
+        "ioc_model": "ELL14",
+        "ioc_name": "ioc-lm2k2-atm-ell-02",
+        "ioc_release": "/reg/g/pcds/epics/ioc/common/thorlabs-ell/R0.0.6",
+        "ioc_serial": "DT03BIFA",
+        "ioc_type": "Elliptec",
+        "kwargs": {
+            "channel": "{{ioc_channel}}",
+            "name": "{{name}}",
+            "port": "0"
+        },
+        "last_edit": "Mon Oct  4 18:50:58 2021",
+        "lightpath": false,
+        "location_group": "3_lm2k2_atm",
+        "name": "lm2k2_atm_mp1_wp1_rm1",
+        "prefix": "LM2K2:ATM:ELL:1",
+        "stand": null,
+        "type": "pcdsdevices.happi.containers.Elliptec",
+        "z": -1.0
+    },
+    "lm2k2_atm_mp2_pol2": {
+        "_id": "lm2k2_atm_mp2_pol2",
+        "active": true,
+        "args": [
+            "{{prefix}}"
+        ],
+        "beamline": "CRIX_MODS",
+        "creation": "Mon Oct  4 18:48:00 2021",
+        "device_class": "pcdsdevices.device_types.EllRotation",
+        "documentation": null,
+        "functional_group": "elliptecs",
+        "ioc_alias": "LM2K2:ATM_MP2_POL2:M3",
+        "ioc_arch": "rhel7-x86_64",
+        "ioc_base": "LM2K2:ATM:ELL:0",
+        "ioc_channel": "4",
+        "ioc_engineer": "tjohnson",
+        "ioc_hutch": "LAS",
+        "ioc_location": "ChemRIXS MODS",
+        "ioc_model": "ELL14",
+        "ioc_name": "ioc-lm2k2-atm-ell-02",
+        "ioc_release": "/reg/g/pcds/epics/ioc/common/thorlabs-ell/R0.0.6",
+        "ioc_serial": "DT03BIFA",
+        "ioc_type": "Elliptec",
+        "kwargs": {
+            "channel": "{{ioc_channel}}",
+            "name": "{{name}}",
+            "port": "0"
+        },
+        "last_edit": "Mon Oct  4 18:48:00 2021",
+        "lightpath": false,
+        "location_group": "3_lm2k2_atm",
+        "name": "lm2k2_atm_mp2_pol2",
+        "prefix": "LM2K2:ATM:ELL:1",
+        "stand": null,
+        "type": "pcdsdevices.happi.containers.Elliptec",
         "z": -1.0
     },
     "lm2k2_com_dp1_tf1_ff1": {
@@ -25286,9 +25286,9 @@
         "kwargs": {
             "name": "{{name}}"
         },
-        "last_edit": "Tue Dec 15 18:46:09 2026",
+        "last_edit": "Thu Dec 17 14:54:51 2026",
         "lightpath": false,
-        "location_group": "3_lm2k2_atm",
+        "location_group": "3_lm3k2_atm",
         "name": "lm3k2_atm_mp1_dly1",
         "output_branches": null,
         "prefix": "LM3K2:ATM_MP1_DLY1",
@@ -25327,9 +25327,9 @@
             "tilt_pv": "{{ioc_tilt_suffix}}",
             "tip_pv": "{{ioc_tip_suffix}}"
         },
-        "last_edit": "Mon Dec 14 18:01:54 2026",
+        "last_edit": "Thu Dec 17 14:54:54 2026",
         "lightpath": false,
-        "location_group": "3_lm2k2_atm",
+        "location_group": "3_lm3k2_atm",
         "name": "lm3k2_atm_mp1_mr10",
         "output_branches": null,
         "prefix": "LM3K2:ATM_MP1_MR10",
@@ -25368,9 +25368,9 @@
             "tilt_pv": "{{ioc_tilt_suffix}}",
             "tip_pv": "{{ioc_tip_suffix}}"
         },
-        "last_edit": "Mon Dec 14 18:02:11 2026",
+        "last_edit": "Thu Dec 17 14:54:57 2026",
         "lightpath": false,
-        "location_group": "3_lm2k2_atm",
+        "location_group": "3_lm3k2_atm",
         "name": "lm3k2_atm_mp1_mr11",
         "output_branches": null,
         "prefix": "LM3K2:ATM_MP1_MR11",
@@ -25409,9 +25409,9 @@
             "tilt_pv": "{{ioc_tilt_suffix}}",
             "tip_pv": "{{ioc_tip_suffix}}"
         },
-        "last_edit": "Mon Dec 14 18:01:32 2026",
+        "last_edit": "Thu Dec 17 14:54:59 2026",
         "lightpath": false,
-        "location_group": "3_lm2k2_atm",
+        "location_group": "3_lm3k2_atm",
         "name": "lm3k2_atm_mp1_mr9",
         "output_branches": null,
         "prefix": "LM3K2:ATM_MP1_MR9",
@@ -25448,9 +25448,9 @@
             "name": "{{name}}",
             "port": "0"
         },
-        "last_edit": "Tue Dec 15 18:41:46 2026",
+        "last_edit": "Thu Dec 17 14:55:02 2026",
         "lightpath": false,
-        "location_group": "3_lm2k2_atm",
+        "location_group": "3_lm3k2_atm",
         "name": "lm3k2_atm_mp1_sl1_ell",
         "output_branches": null,
         "prefix": "LM3K2:ATM_MP1_SL1:ELL",
@@ -25487,12 +25487,12 @@
         "kwargs": {
             "name": "{{name}}"
         },
-        "last_edit": "Fri Dec 11 14:04:05 2026",
+        "last_edit": "Thu Dec 17 15:15:44 2026",
         "lightpath": false,
-        "location_group": "2_lm2k2_atm",
+        "location_group": "3_lm3k2_atm",
         "name": "lm3k2_atm_mp1_tf1_ff1",
         "output_branches": null,
-        "prefix": "LM3K2:ATM_MP1_TF1_FF1",
+        "prefix": "LM3K2:ATM_MP1_TF1_FF1:",
         "stand": null,
         "type": "pcdsdevices.happi.containers.LasBasler",
         "z": -1.0
@@ -25526,12 +25526,12 @@
         "kwargs": {
             "name": "{{name}}"
         },
-        "last_edit": "Fri Dec 11 14:04:05 2026",
+        "last_edit": "Thu Dec 17 15:16:43 2026",
         "lightpath": false,
-        "location_group": "2_lm2k2_atm",
+        "location_group": "3_lm3k2_atm",
         "name": "lm3k2_atm_mp1_tf1_nf1",
         "output_branches": null,
-        "prefix": "LM3K2:ATM_MP1_TF1_NF1",
+        "prefix": "LM3K2:ATM_MP1_TF1_NF1:",
         "stand": null,
         "type": "pcdsdevices.happi.containers.LasBasler",
         "z": -1.0
@@ -25565,9 +25565,9 @@
             "name": "{{name}}",
             "port": "0"
         },
-        "last_edit": "Tue Dec 15 18:41:46 2026",
+        "last_edit": "Thu Dec 17 14:55:10 2026",
         "lightpath": false,
-        "location_group": "3_lm2k2_atm",
+        "location_group": "3_lm3k2_atm",
         "name": "lm3k2_atm_mp1_wp1_ell",
         "output_branches": null,
         "prefix": "LM3K2:ATM_MP1_WP1:ELL",
@@ -25604,9 +25604,9 @@
             "name": "{{name}}",
             "port": "0"
         },
-        "last_edit": "Tue Dec 15 18:41:46 2026",
+        "last_edit": "Thu Dec 17 15:05:17 2026",
         "lightpath": false,
-        "location_group": "5_lm2k2_ejx",
+        "location_group": "5_lm3k2_ejx",
         "name": "lm3k2_ejx_mp1_fw_ell",
         "output_branches": null,
         "prefix": "LM3K2:EJX_MP1_FW:ELL",
@@ -25640,9 +25640,9 @@
         "kwargs": {
             "name": "{{name}}"
         },
-        "last_edit": "Tue Dec 15 18:46:11 2026",
+        "last_edit": "Thu Dec 17 15:05:20 2026",
         "lightpath": false,
-        "location_group": "5_lm2k2_ejx",
+        "location_group": "5_lm3k2_ejx",
         "name": "lm3k2_ejx_mp1_ls1_x",
         "output_branches": null,
         "prefix": "LM3K2:EJX_MP1_LS1_X",
@@ -25676,9 +25676,9 @@
         "kwargs": {
             "name": "{{name}}"
         },
-        "last_edit": "Tue Dec 15 18:46:13 2026",
+        "last_edit": "Thu Dec 17 15:05:22 2026",
         "lightpath": false,
-        "location_group": "5_lm2k2_ejx",
+        "location_group": "5_lm3k2_ejx",
         "name": "lm3k2_ejx_mp1_ls1_y",
         "output_branches": null,
         "prefix": "LM3K2:EJX_MP1_LS1_Y",
@@ -25712,9 +25712,9 @@
         "kwargs": {
             "name": "{{name}}"
         },
-        "last_edit": "Tue Dec 15 18:46:16 2026",
+        "last_edit": "Thu Dec 17 15:05:25 2026",
         "lightpath": false,
-        "location_group": "5_lm2k2_ejx",
+        "location_group": "5_lm3k2_ejx",
         "name": "lm3k2_ejx_mp1_ls1_z",
         "output_branches": null,
         "prefix": "LM3K2:EJX_MP1_LS1_Z",
@@ -25751,9 +25751,9 @@
             "name": "{{name}}",
             "port": "0"
         },
-        "last_edit": "Tue Dec 15 18:41:46 2026",
+        "last_edit": "Thu Dec 17 15:05:27 2026",
         "lightpath": false,
-        "location_group": "5_lm2k2_ejx",
+        "location_group": "5_lm3k2_ejx",
         "name": "lm3k2_ejx_mp1_sl1_ell",
         "output_branches": null,
         "prefix": "LM3K2:EJX_MP1_SL1:ELL",
@@ -25790,12 +25790,12 @@
         "kwargs": {
             "name": "{{name}}"
         },
-        "last_edit": "Fri Dec 11 14:04:05 2026",
+        "last_edit": "Thu Dec 17 15:16:43 2026",
         "lightpath": false,
-        "location_group": "5_lm2k2_ejx",
+        "location_group": "5_lm3k2_ejx",
         "name": "lm3k2_ejx_mp1_tf1_ff1",
         "output_branches": null,
-        "prefix": "LM3K2:EJX_MP1_TF1_FF1",
+        "prefix": "LM3K2:EJX_MP1_TF1_FF1:",
         "stand": null,
         "type": "pcdsdevices.happi.containers.LasBasler",
         "z": -1.0
@@ -25829,12 +25829,12 @@
         "kwargs": {
             "name": "{{name}}"
         },
-        "last_edit": "Fri Dec 11 14:04:05 2026",
+        "last_edit": "Thu Dec 17 15:16:43 2026",
         "lightpath": false,
-        "location_group": "5_lm2k2_ejx",
+        "location_group": "5_lm3k2_ejx",
         "name": "lm3k2_ejx_mp1_tf1_nf1",
         "output_branches": null,
-        "prefix": "LM3K2:EJX_MP1_TF1_NF1",
+        "prefix": "LM3K2:EJX_MP1_TF1_NF1:",
         "stand": null,
         "type": "pcdsdevices.happi.containers.LasBasler",
         "z": -1.0
@@ -25868,12 +25868,12 @@
         "kwargs": {
             "name": "{{name}}"
         },
-        "last_edit": "Fri Dec 11 14:04:05 2026",
+        "last_edit": "Thu Dec 17 15:16:43 2026",
         "lightpath": false,
-        "location_group": "5_lm2k2_ejx",
+        "location_group": "5_lm3k2_ejx",
         "name": "lm3k2_ejx_virt_sample_ff1",
         "output_branches": null,
-        "prefix": "LM3K2:EJX_VIRT_SAMPLE_FF1",
+        "prefix": "LM3K2:EJX_VIRT_SAMPLE_FF1:",
         "stand": null,
         "type": "pcdsdevices.happi.containers.LasBasler",
         "z": -1.0
@@ -25904,9 +25904,9 @@
         "kwargs": {
             "name": "{{name}}"
         },
-        "last_edit": "Tue Dec 15 18:46:18 2026",
+        "last_edit": "Thu Dec 17 14:54:24 2026",
         "lightpath": false,
-        "location_group": "1_lm2k2_inj",
+        "location_group": "1_lm3k2_inj",
         "name": "lm3k2_inj_mp1_att1_wp1",
         "output_branches": null,
         "prefix": "LM3K2:INJ_MP1_ATT1_WP1",
@@ -25945,9 +25945,9 @@
             "tilt_pv": "{{ioc_tilt_suffix}}",
             "tip_pv": "{{ioc_tip_suffix}}"
         },
-        "last_edit": "Fri Dec 11 15:28:42 2026",
+        "last_edit": "Thu Dec 17 14:54:26 2026",
         "lightpath": false,
-        "location_group": "1_lm2k2_inj",
+        "location_group": "1_lm3k2_inj",
         "name": "lm3k2_inj_mp1_mr1",
         "output_branches": null,
         "prefix": "LM3K2:INJ_MP1_MR1",
@@ -25986,9 +25986,9 @@
             "tilt_pv": "{{ioc_tilt_suffix}}",
             "tip_pv": "{{ioc_tip_suffix}}"
         },
-        "last_edit": "Fri Dec 11 15:28:42 2026",
+        "last_edit": "Thu Dec 17 14:54:29 2026",
         "lightpath": false,
-        "location_group": "1_lm2k2_inj",
+        "location_group": "1_lm3k2_inj",
         "name": "lm3k2_inj_mp1_mr2",
         "output_branches": null,
         "prefix": "LM3K2:INJ_MP1_MR2",
@@ -26025,12 +26025,12 @@
         "kwargs": {
             "name": "{{name}}"
         },
-        "last_edit": "Fri Dec 11 14:04:05 2026",
+        "last_edit": "Thu Dec 17 15:16:43 2026",
         "lightpath": false,
-        "location_group": "1_lm2k2_inj",
+        "location_group": "1_lm3k2_inj",
         "name": "lm3k2_inj_mp1_tf1_ff1",
         "output_branches": null,
-        "prefix": "LM3K2:INJ_MP1_TF1_FF1",
+        "prefix": "LM3K2:INJ_MP1_TF1_FF1:",
         "stand": null,
         "type": "pcdsdevices.happi.containers.LasBasler",
         "z": -1.0
@@ -26064,12 +26064,12 @@
         "kwargs": {
             "name": "{{name}}"
         },
-        "last_edit": "Fri Dec 11 14:04:05 2026",
+        "last_edit": "Thu Dec 17 15:16:43 2026",
         "lightpath": false,
-        "location_group": "1_lm2k2_inj",
+        "location_group": "1_lm3k2_inj",
         "name": "lm3k2_inj_mp1_tf1_nf1",
         "output_branches": null,
-        "prefix": "LM3K2:INJ_MP1_TF1_NF1",
+        "prefix": "LM3K2:INJ_MP1_TF1_NF1:",
         "stand": null,
         "type": "pcdsdevices.happi.containers.LasBasler",
         "z": -1.0
